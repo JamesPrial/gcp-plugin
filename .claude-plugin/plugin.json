@@ -1,0 +1,25 @@
+{
+  "name": "google-cloud",
+  "version": "0.1.0",
+  "description": "Google Cloud Platform and Firebase development toolkit with specialized agents, skills, bundled MCP servers, and CLI guidance for gcloud and firebase tools",
+  "author": {
+    "name": "James Prial"
+  },
+  "license": "MIT",
+  "keywords": [
+    "gcp",
+    "google-cloud",
+    "firebase",
+    "cloud-run",
+    "cloud-functions",
+    "bigquery",
+    "firestore",
+    "gke",
+    "vertex-ai",
+    "cloud-build",
+    "iam",
+    "cloud-storage",
+    "firebase-hosting",
+    "firebase-auth"
+  ]
+}
